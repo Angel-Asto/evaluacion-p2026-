@@ -1,3 +1,187 @@
-body {
-  font-family: Arial, Helvetica, sans-serif;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#003366;
+}
+
+.logo{
+height:40px;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+/* BANNER */
+.banner img{
+width:100%;
+}
+
+/* MAIN */
+main{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* TAG */
+.tag{
+color:#FFAA00;
+font-size:12px;
+font-weight:bold;
+}
+
+/* NOSOTROS */
+#nosotros{
+display:flex;
+align-items:center;
+gap:40px;
+padding:70px 0;
+}
+
+#nosotros img{
+width:400px;
+border-radius:10px;
+}
+
+/* VALORES */
+#valores{
+background:#003366;
+padding:60px;
+color:white;
+}
+
+.valores{
+display:flex;
+gap:20px;
+margin-top:30px;
+}
+
+.valores article{
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+}
+
+/* SERVICIOS */
+#servicios{
+padding:70px 0;
+}
+
+.servicios{
+display:flex;
+gap:20px;
+margin-top:30px;
+}
+
+.servicios article{
+border:1px solid #D9D9D9;
+padding:20px;
+border-radius:10px;
+}
+
+.icono{
+background:#A3D9A5;
+width:40px;
+height:40px;
+border-radius:8px;
+}
+
+/* COBERTURA */
+#cobertura{
+background:#f5f5f5;
+padding:50px;
+}
+
+.cobertura{
+display:flex;
+justify-content:space-between;
+}
+
+.zonas{
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+.ciudades span{
+background:#003366;
+color:white;
+padding:5px 10px;
+border-radius:20px;
+margin:5px;
+display:inline-block;
+}
+
+/* CONTACTO */
+.contacto{
+display:flex;
+gap:40px;
+}
+
+.info{
+background:#D9D9D9;
+padding:20px;
+border-radius:10px;
+}
+
+form{
+flex:1;
+display:flex;
+flex-direction:column;
+}
+
+input,textarea{
+padding:10px;
+margin:5px 0 10px 0;
+border:1px solid #D9D9D9;
+}
+
+button{
+background:#FFAA00;
+border:none;
+padding:12px;
+border-radius:20px;
+}
+
+/* FOOTER */
+footer{
+background:#003366;
+color:white;
+padding:50px 10%;
+margin-top:50px;
+}
+
+.footer{
+display:flex;
+justify-content:space-between;
+}
+
+footer a{
+display:block;
+color:white;
+text-decoration:none;
+}
+
+.copy{
+text-align:center;
+margin-top:30px;
 }
